@@ -1,0 +1,14 @@
+<h2>Prueba de sockets</h2>
+
+
+@section Scripts{
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/9.0.6/signalr.min.js"></script>
+    <script>
+        const conn = new signalR.HubConnectionBuilder().withUrl("/MapaWebSocketServer").build();
+        conn.start().then((e) => {
+            console.log("Conexión exitosa.")
+        }).catch((e) => {
+            console.log("Error de conexión al servidor.")
+        });
+    </script>
+}
